@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Girls Beauty Salon — Luxury Hair, Beauty &amp; Style Atelier</title>
+  <meta name="description" content="The Girls Beauty Salon is an ultra-luxurious anime-inspired beauty house offering couture hair styling, interactive look previews, hydra facials, bridal artistry, and signature spa rituals.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2357336F' stroke='%23B89562' stroke-width='3'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23F3EBDD'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- ========================================================================
+       HEADER / NAVIGATION
+       ======================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" id="brandLogoLink" aria-label="The Girls Beauty Salon Home">
+        <span class="brand-crest" aria-hidden="true">G</span>
+        <span class="brand-text">
+          <span class="brand-text__name">The Girls</span>
+          <span class="brand-text__sub">Beauty Salon</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#studio" class="nav-link" id="navStudio">Style Studio</a></li>
+          <li><a href="#sanctuary" class="nav-link" id="navSanctuary">The Sanctuary</a></li>
+          <li><a href="#services" class="nav-link" id="navServices">Services</a></li>
+          <li><a href="#reviews" class="nav-link" id="navReviews">Journal</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn--primary btn--sm" id="headerBookBtn" data-open-booking="true">
+          Book Visit
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+        </button>
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Open navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__panel">
+      <div>
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="eyebrow">Navigation</span>
+          <button type="button" class="modal-close" id="mobileCloseBtn" aria-label="Close navigation menu" style="position:static;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <ul class="mobile-drawer__links">
+          <li><a href="#studio" class="mobile-nav-link">Find Your Look</a></li>
+          <li><a href="#sanctuary" class="mobile-nav-link">The Sanctuary</a></li>
+          <li><a href="#services" class="mobile-nav-link">Luxury Services</a></li>
+          <li><a href="#reviews" class="mobile-nav-link">Client Reflections</a></li>
+        </ul>
+      </div>
+      <button type="button" class="btn btn--primary" id="mobileBookBtn" data-open-booking="true" style="width:100%;">
+        Book Your Appointment
+      </button>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ======================================================================
+         HERO SECTION
+         ====================================================================== -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__orb hero__orb--purple" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--gold" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal is-visible">
+          <div class="hero__brand">THE GIRLS BEAUTY SALON</div>
+          <h1 class="hero__title">
+            Beauty Begins
+            <em>With You.</em>
+          </h1>
+          <p class="hero__subtitle">Discover your style. Transform your beauty.</p>
+          <p class="hero__desc">
+            Step into an international beauty maison where haute-couture hair architecture,
+            luminous skincare rituals, and our digital style atelier unite under soft royal
+            purple and champagne light.
+          </p>
+
+          <div class="hero__cta-group">
+            <a href="#services" class="btn btn--secondary" id="heroExploreBtn">
+              Explore Services
+            </a>
+            <button type="button" class="btn btn--primary" id="heroBookBtn" data-open-booking="true">
+              Book Your Appointment
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+
+          <div class="hero__pillars">
+            <div class="hero__pillar">
+              <span class="hero__pillar-num">18</span>
+              <span class="hero__pillar-label">Live Look Previews</span>
+            </div>
+            <div class="hero__pillar">
+              <span class="hero__pillar-num">09</span>
+              <span class="hero__pillar-label">Signature Rituals</span>
+            </div>
+            <div class="hero__pillar">
+              <span class="hero__pillar-num">5★</span>
+              <span class="hero__pillar-label">Private Suite Care</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal is-visible">
+          <div class="hero__arch-frame" id="heroMuseFrame">
+            <div class="hero__arch-inner">
+              <img
+                src="assets/hero_muse.jpg"
+                alt="The Girls Beauty Salon signature semi-realistic 3D anime-inspired brand muse with glossy flowing dark hair, pearl earrings, and champagne silk wrap"
+                class="hero__portrait"
+                width="864"
+                height="1152"
+                fetchpriority="high"
+              >
+              <div class="hero__lighting-veil" aria-hidden="true"></div>
+              <div class="hero__caption">
+                <div>
+                  <div class="hero__caption-title">Atelier Muse No. 01</div>
+                  <div class="hero__caption-sub">Signature Obsidian Waves</div>
+                </div>
+                <a href="#studio" class="btn btn--gold-outline btn--sm" id="heroTryLookBtn">Try Studio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         COUTURE MARQUEE RIBBON
+         ====================================================================== -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Luxury Hair Spa <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Couture Color Atelier <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Keratin Infusion <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Hydra Facial Glow <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Bridal Artistry <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Sculpted Nail Art <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Luxury Hair Spa <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Couture Color Atelier <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Keratin Infusion <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Hydra Facial Glow <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Bridal Artistry <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Sculpted Nail Art <span class="marquee-dot"></span></span>
+      </div>
+    </div>
+
+    <!-- ======================================================================
+         INTERACTIVE HAIRSTYLE STUDIO — "FIND YOUR PERFECT LOOK"
+         ====================================================================== -->
+    <section class="studio-section" id="studio" aria-labelledby="studioHeading">
+      <div class="container">
+        <div class="studio-header reveal">
+          <span class="eyebrow eyebrow--center">Interactive Hairstyle Studio</span>
+          <h2 class="section-title section-title--light" id="studioHeading">
+            Find Your <em>Perfect Look</em>
+          </h2>
+          <p class="section-lead section-lead--light">
+            Explore real studio cut and shade renders on our salon muse across
+            <strong>Long Hair</strong>, <strong>Short Hair</strong>, and <strong>Bob Cut</strong>
+            in six couture tones, or inspect bespoke silhouette blueprints for five signature cuts.
+          </p>
+        </div>
+
+        <div class="studio-layout">
+          <!-- LEFT: Prominent Character Preview Stage -->
+          <div class="studio-stage reveal">
+            <div class="stage-frame">
+              <div class="stage-viewport" id="stageViewport">
+                <!-- Base & Active Portrait Images -->
+                <img
+                  src="assets/hero_muse.jpg"
+                  alt="Base portrait of the salon muse"
+                  class="stage-img stage-img--base"
+                  id="stageBaseImg"
+                  width="864"
+                  height="1152"
+                >
+                <img
+                  src="assets/hero_muse.jpg"
+                  alt="Customized hairstyle preview of the salon muse"
+                  class="stage-img stage-img--active"
+                  id="stageActiveImg"
+                  width="864"
+                  height="1152"
+                >
+
+                <!-- Interactive Split-Compare Layer (Original vs Customized) -->
+                <div class="compare-layer" id="compareLayer">
+                  <img
+                    src="assets/hero_muse.jpg"
+                    alt="Original natural Obsidian Espresso look for comparison"
+                    class="stage-img"
+                    id="compareBeforeImg"
+                    width="864"
+                    height="1152"
+                  >
+                </div>
+                <div class="compare-labels" aria-hidden="true">
+                  <span class="compare-tag">Original</span>
+                  <span class="compare-tag" id="compareAfterLabel">Custom Shade</span>
+                </div>
+                <div class="compare-divider" id="compareDivider" aria-hidden="true">
+                  <span class="compare-handle">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18-6-6 6-6"/><path d="m15 6 6 6-6 6"/></svg>
+                  </span>
+                </div>
+                <input
+                  type="range"
+                  min="5"
+                  max="95"
+                  value="50"
+                  aria-label="Drag to compare original and customized hair color"
+                  class="compare-range"
+                  id="compareRange"
+                >
+
+                <!-- Silhouette Blueprint Stage (shown honestly for the 5 guide cuts) -->
+                <div class="silhouette-stage" id="silhouetteStage" aria-hidden="true">
+                  <div class="silhouette-stage__eyebrow">
+                    <span>Atelier Cut Blueprint</span>
+                    <span>Silhouette Guide</span>
+                  </div>
+                  <div class="silhouette-stage__art" id="silhouetteArt"></div>
+                  <div class="silhouette-stage__info">
+                    <h3 class="silhouette-stage__name" id="silhouetteName">Layer Cut</h3>
+                    <p class="silhouette-stage__note" id="silhouetteNote"></p>
+                    <div class="silhouette-stage__meta" id="silhouetteMeta"></div>
+                    <button type="button" class="btn btn--gold-outline btn--sm" id="returnToMuseBtn">
+                      Return to 3D Muse Preview
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="stage-bar">
+              <div class="stage-bar__look">
+                <span class="stage-bar__label" id="activeModeLabel">Live 3D Muse Preview</span>
+                <span class="stage-bar__value" id="activeLookValue">Long Hair · Obsidian Espresso</span>
+              </div>
+              <button type="button" class="compare-btn" id="toggleCompareBtn" aria-pressed="false">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+                Compare
+              </button>
+            </div>
+          </div>
+
+          <!-- RIGHT: Customization Controls -->
+          <div class="studio-controls reveal">
+            <!-- Step 1: Hairstyles -->
+            <div class="control-group">
+              <div class="control-group__head">
+                <h3 class="control-group__title">01. Select Hairstyle</h3>
+                <span class="control-group__hint">8 Couture Cuts</span>
+              </div>
+
+              <div class="control-subgroup-label">Live 3D Muse Portraits</div>
+              <div class="style-grid" id="liveStylesGrid" role="radiogroup" aria-label="Live 3D Muse hairstyles">
+                <!-- Populated by app.js -->
+              </div>
+
+              <div class="control-subgroup-label">Atelier Silhouette Guides (In-Salon Consultation)</div>
+              <div class="style-grid style-grid--guides" id="guideStylesGrid" role="radiogroup" aria-label="Silhouette guide hairstyles">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+
+            <!-- Step 2: Hair Colors -->
+            <div class="control-group">
+              <div class="control-group__head">
+                <h3 class="control-group__title">02. Select Hair Color</h3>
+                <span class="control-group__hint">6 Silk Gloss Shades</span>
+              </div>
+              <div class="swatch-grid" id="colorSwatchesGrid" role="radiogroup" aria-label="Hair colors">
+                <!-- Populated by app.js -->
+              </div>
+            </div>
+
+            <!-- Summary & Direct Booking Bridge -->
+            <div class="studio-summary">
+              <div>
+                <h4 class="studio-summary__title" id="summaryTitle">Long Hair in Obsidian Espresso</h4>
+                <p class="studio-summary__desc" id="summaryDesc">
+                  Luminous signature waves finished with mirror-shine gloss. Ready to reserve with your senior stylist.
+                </p>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm" id="bookSelectedLookBtn">
+                Reserve This Look
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         THE SANCTUARY — INTERIOR SHOWCASE
+         ====================================================================== -->
+    <section class="sanctuary-section" id="sanctuary" aria-labelledby="sanctuaryHeading">
+      <div class="container sanctuary-grid">
+        <div class="sanctuary-media reveal">
+          <img
+            src="assets/salon_interior.jpg"
+            alt="Ultra-luxurious interior of The Girls Beauty Salon with warm ivory travertine walls, arched backlit champagne gold mirrors, and plush royal purple velvet chairs"
+            width="1376"
+            height="768"
+          >
+        </div>
+
+        <div class="sanctuary-copy reveal">
+          <span class="eyebrow">The Flagship Maison</span>
+          <h2 class="section-title" id="sanctuaryHeading">
+            A Sanctuary of <em>Quiet Opulence</em>
+          </h2>
+          <p class="section-lead">
+            Designed with sculptural travertine arches, backlit champagne-gold mirrors, and
+            royal purple velvet suites, every appointment unfolds like a private beauty ritual.
+          </p>
+
+          <div class="sanctuary-features">
+            <div class="sanctuary-feature">
+              <span class="sanctuary-feature__mark">I</span>
+              <div>
+                <h3 class="sanctuary-feature__title">Bespoke Consultation</h3>
+                <p class="sanctuary-feature__text">Personal face-geometry, undertone, and hair-porosity diagnosis before every service.</p>
+              </div>
+            </div>
+            <div class="sanctuary-feature">
+              <span class="sanctuary-feature__mark">II</span>
+              <div>
+                <h3 class="sanctuary-feature__title">Couture Formulations</h3>
+                <p class="sanctuary-feature__text">Botanical elixirs, bond-protecting glosses, and clinical-grade hydration serums.</p>
+              </div>
+            </div>
+            <div class="sanctuary-feature">
+              <span class="sanctuary-feature__mark">III</span>
+              <div>
+                <h3 class="sanctuary-feature__title">Private Bridal Suites</h3>
+                <p class="sanctuary-feature__text">Tranquil sunlit chambers tailored for bridal mornings, refreshments, and unhurried luxury.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         LUXURY SALON EXPERIENCE — ALL 9 SERVICES
+         ====================================================================== -->
+    <section class="services-section" id="services" aria-labelledby="servicesHeading">
+      <div class="container">
+        <div class="services-header reveal">
+          <div class="services-header__left">
+            <span class="eyebrow">Luxury Salon Experience</span>
+            <h2 class="section-title" id="servicesHeading">
+              Signature <em>Rituals &amp; Services</em>
+            </h2>
+            <p class="section-lead">
+              Nine curated experiences crafted to restore luminosity, sculpt elegance, and elevate
+              every detail from crown to fingertips.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter salon services">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" id="tabAll">All Rituals</button>
+            <button type="button" class="filter-tab" data-filter="hair" role="tab" aria-selected="false" id="tabHair">Hair Atelier</button>
+            <button type="button" class="filter-tab" data-filter="skin" role="tab" aria-selected="false" id="tabSkin">Skin &amp; Glow</button>
+            <button type="button" class="filter-tab" data-filter="bridal-nails" role="tab" aria-selected="false" id="tabBridal">Bridal &amp; Nails</button>
+          </div>
+        </div>
+
+        <!-- Signature Featured Rituals with Bespoke Editorial Photography -->
+        <div class="featured-rituals">
+          <article class="ritual-card reveal" data-category="hair">
+            <div class="ritual-card__media">
+              <img
+                src="assets/service_hair_spa.jpg"
+                alt="Luxury Hair Spa treatment in a warm ivory ceramic basin with golden serum and royal purple silk towel"
+                  >
+              <span class="ritual-card__badge">Signature Ritual</span>
+            </div>
+            <div class="ritual-card__body">
+              <div class="ritual-card__top">
+                <h3 class="ritual-card__title">Luxury Hair Spa</h3>
+                <span class="ritual-card__price">From &#8377;2,800</span>
+              </div>
+              <p class="ritual-card__desc">
+                Warm micro-mist infusion, deep scalp acupressure, and pearlescent botanical masks
+                designed to revive stressed strands with weightless silkiness.
+              </p>
+              <div class="ritual-card__foot">
+                <span class="ritual-card__meta">75 Minutes &middot; Steam &amp; Elixir</span>
+                <button type="button" class="btn btn--primary btn--sm" data-book-service="Luxury Hair Spa">Reserve</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="ritual-card reveal" data-category="hair">
+            <div class="ritual-card__media">
+              <img
+                src="assets/service_keratin.jpg"
+                alt="Ultra-glossy silky hair after a couture Keratin Treatment beside a golden elixir bottle and purple silk drapery"
+              >
+              <span class="ritual-card__badge">Mirror Shine</span>
+            </div>
+            <div class="ritual-card__body">
+              <div class="ritual-card__top">
+                <h3 class="ritual-card__title">Keratin Treatment</h3>
+                <span class="ritual-card__price">From &#8377;6,500</span>
+              </div>
+              <p class="ritual-card__desc">
+                Formaldehyde-free liquid keratin therapy that seals the cuticle, tames humidity,
+                and delivers up to four months of effortless glass-hair radiance.
+              </p>
+              <div class="ritual-card__foot">
+                <span class="ritual-card__meta">150 Minutes &middot; Frizz Shield</span>
+                <button type="button" class="btn btn--primary btn--sm" data-book-service="Keratin Treatment">Reserve</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Remaining 7 Curated Atelier Services -->
+        <div class="atelier-grid" id="atelierServicesGrid">
+          <!-- Hair Smoothening -->
+          <article class="service-card reveal" data-category="hair">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4c2 4 2 12 0 16"/><path d="M12 3c2 5 2 13 0 18"/><path d="M19 4c2 4 2 12 0 16"/></svg>
+            </div>
+            <span class="service-card__cat">Hair Atelier</span>
+            <h3 class="service-card__title">Hair Smoothening</h3>
+            <p class="service-card__desc">
+              Sleek, natural-movement texture refinement with bond-guard proteins for soft,
+              manageable shine without stiffness.
+            </p>
+            <div class="service-card__foot">
+              <div class="service-card__price-block">
+                <span class="service-card__price">From &#8377;5,500</span>
+                <span class="service-card__duration">180 Min</span>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" data-book-service="Hair Smoothening">Reserve</button>
+            </div>
+          </article>
+
+          <!-- Hair Coloring -->
+          <article class="service-card reveal" data-category="hair">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </div>
+            <span class="service-card__cat">Hair Atelier</span>
+            <h3 class="service-card__title">Hair Coloring</h3>
+            <p class="service-card__desc">
+              Multi-dimensional balayage, couture glossing, champagne blonding, and rich plum
+              tints formulated to flatter your undertone.
+            </p>
+            <div class="service-card__foot">
+              <div class="service-card__price-block">
+                <span class="service-card__price">From &#8377;4,200</span>
+                <span class="service-card__duration">120 Min</span>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" data-book-service="Hair Coloring">Reserve</button>
+            </div>
+          </article>
+
+          <!-- Hydra Facial -->
+          <article class="service-card reveal" data-category="skin">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8L12 14.6l-5 3.6 1.9-5.8-4.9-3.6h6.1z"/></svg>
+            </div>
+            <span class="service-card__cat">Skin &amp; Glow</span>
+            <h3 class="service-card__title">Hydra Facial</h3>
+            <p class="service-card__desc">
+              Clinical vortex cleansing, gentle lymphatic sculpting, hyaluronic infusion, and
+              LED calm-light therapy for instant glass skin.
+            </p>
+            <div class="service-card__foot">
+              <div class="service-card__price-block">
+                <span class="service-card__price">From &#8377;3,900</span>
+                <span class="service-card__duration">60 Min</span>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" data-book-service="Hydra Facial">Reserve</button>
+            </div>
+          </article>
+
+          <!-- Premium Skin Care -->
+          <article class="service-card reveal" data-category="skin">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8c2.2 0 4 1.8 4 4s-1.8 4-4 4-4-1.8-4-4 1.8-4 4-4z"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>
+            </div>
+            <span class="service-card__cat">Skin &amp; Glow</span>
+            <h3 class="service-card__title">Premium Skin Care</h3>
+            <p class="service-card__desc">
+              Customized brightening rituals, 24K gold peptide masks, and barrier-repair ampoules
+              tailored to seasonal skin needs.
+            </p>
+            <div class="service-card__foot">
+              <div class="service-card__price-block">
+                <span class="service-card__price">From &#8377;3,200</span>
+                <span class="service-card__duration">75 Min</span>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" data-book-service="Premium Skin Care">Reserve</button>
+            </div>
+          </article>
+
+          <!-- Bridal Makeup -->
+          <article class="service-card reveal" data-category="bridal-nails">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18l-2-10-4.5 4L12 6l-2.5 6L5 8l-2 10z"/></svg>
+            </div>
+            <span class="service-card__cat">Bridal &amp; Nails</span>
+            <h3 class="service-card__title">Bridal Makeup</h3>
+            <p class="service-card__desc">
+              Luminous HD airbrush artistry, bespoke couture hair styling, veil and jewelry
+              setting, plus private suite bridal preparation.
+            </p>
+            <div class="service-card__foot">
+              <div class="service-card__price-block">
+                <span class="service-card__price">From &#8377;18,500</span>
+                <span class="service-card__duration">180 Min</span>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" data-book-service="Bridal Makeup">Reserve</button>
+            </div>
+          </article>
+
+          <!-- Nail Art -->
+          <article class="service-card reveal" data-category="bridal-nails">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21V9a4 4 0 0 1 8 0v12"/><path d="M9 12h6"/><path d="M10 6.5c.6-.3 1.3-.5 2-.5s1.4.2 2 .5"/></svg>
+            </div>
+            <span class="service-card__cat">Bridal &amp; Nails</span>
+            <h3 class="service-card__title">Nail Art</h3>
+            <p class="service-card__desc">
+              Japanese gel extensions, pearl chrome finishes, fine-line gold leaf, and delicate
+              editorial floral detailing sculpted to perfection.
+            </p>
+            <div class="service-card__foot">
+              <div class="service-card__price-block">
+                <span class="service-card__price">From &#8377;1,800</span>
+                <span class="service-card__duration">75 Min</span>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" data-book-service="Nail Art">Reserve</button>
+            </div>
+          </article>
+
+          <!-- Manicure and Pedicure -->
+          <article class="service-card reveal" data-category="bridal-nails">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c4.4 0 8-3.1 8-7 0-2.8-2-5.4-4-7l-4 3-4-3c-2 1.6-4 4.2-4 7 0 3.9 3.6 7 8 7z"/></svg>
+            </div>
+            <span class="service-card__cat">Bridal &amp; Nails</span>
+            <h3 class="service-card__title">Manicure &amp; Pedicure</h3>
+            <p class="service-card__desc">
+              Warm sandalwood and rose-petal soak, botanical exfoliation, cuticle care, soothing
+              shea massage, and high-gloss polish finish.
+            </p>
+            <div class="service-card__foot">
+              <div class="service-card__price-block">
+                <span class="service-card__price">From &#8377;2,200</span>
+                <span class="service-card__duration">90 Min</span>
+              </div>
+              <button type="button" class="btn btn--secondary btn--sm" data-book-service="Manicure and Pedicure">Reserve</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CLIENT REFLECTIONS
+         ====================================================================== -->
+    <section class="experience-section" id="reviews" aria-labelledby="reviewsHeading">
+      <div class="container">
+        <div class="quotes-header reveal">
+          <span class="eyebrow eyebrow--center">Client Journal</span>
+          <h2 class="section-title" id="reviewsHeading">
+            Words of <em>Radiance</em>
+          </h2>
+        </div>
+
+        <div class="quotes-grid">
+          <blockquote class="quote-card reveal">
+            <div>
+              <div class="quote-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote-card__text">
+                &ldquo;Previewing the Rose Gold bob on the studio muse gave me the confidence to
+                finally make the cut. Seeing the finished result in their arched mirrors felt like
+                stepping into a Parisian film.&rdquo;
+              </p>
+            </div>
+            <footer class="quote-card__author">
+              <div class="quote-card__name">Ananya Kapoor</div>
+              <div class="quote-card__role">Bob Cut &amp; Velvet Rose Gold</div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal">
+            <div>
+              <div class="quote-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote-card__text">
+                &ldquo;The Luxury Hair Spa and Hydra Facial transformed my skin and hair a week
+                before my wedding. Their bridal suite feels serene, private, and genuinely world-class.&rdquo;
+              </p>
+            </div>
+            <footer class="quote-card__author">
+              <div class="quote-card__name">Meera Deshmukh</div>
+              <div class="quote-card__role">Bridal Atelier Client</div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-card reveal">
+            <div>
+              <div class="quote-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="quote-card__text">
+                &ldquo;From the royal purple velvet chairs to the Keratin glass-hair finish, every
+                single detail radiates quiet luxury. I refuse to trust my hair anywhere else.&rdquo;
+              </p>
+            </div>
+            <footer class="quote-card__author">
+              <div class="quote-card__name">Riya Malhotra</div>
+              <div class="quote-card__role">Keratin &amp; Royal Plum Gloss</div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         PRIVATE RESERVATION CALLOUT
+         ====================================================================== -->
+    <section class="cta-section" aria-label="Book your visit">
+      <div class="container">
+        <div class="cta-card reveal">
+          <span class="eyebrow eyebrow--center">Private Reservations</span>
+          <h2 class="cta-card__title">
+            Ready for Your <em>Signature Transformation?</em>
+          </h2>
+          <p class="cta-card__desc">
+            Reserve a tailored consultation with our master stylists, colorists, and bridal
+            artists. Complimentary herbal infusion served upon arrival.
+          </p>
+          <div class="cta-card__actions">
+            <button type="button" class="btn btn--primary" id="ctaBookBtn" data-open-booking="true">
+              Book Your Appointment
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+            </button>
+            <a href="#studio" class="btn btn--gold-outline">Revisit Style Studio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand-mark">
+            <span class="brand-crest" aria-hidden="true">G</span>
+            <span class="brand-text">
+              <span class="brand-text__name">The Girls</span>
+              <span class="brand-text__sub">Beauty Salon</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            An ultra-luxurious beauty house blending couture hair design, luminous skincare,
+            bridal artistry, and interactive look curation.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#studio">Interactive Hairstyle Studio</a></li>
+            <li><a href="#sanctuary">The Sanctuary</a></li>
+            <li><a href="#services">Signature Rituals</a></li>
+            <li><a href="#reviews">Client Reflections</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Rituals</h3>
+          <ul class="footer-links">
+            <li><a href="#services">Luxury Hair Spa &amp; Keratin</a></li>
+            <li><a href="#services">Hair Coloring &amp; Smoothening</a></li>
+            <li><a href="#services">Hydra Facial &amp; Skin Care</a></li>
+            <li><a href="#services">Bridal Makeup &amp; Nail Art</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Visit the Maison</h3>
+          <ul class="footer-links">
+            <li>Tuesday &ndash; Sunday: 10:00 AM &ndash; 8:30 PM</li>
+            <li>Private Suites by Appointment</li>
+            <li>concierge@thegirlsbeautysalon.com</li>
+            <li>+91 98200 45018</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 The Girls Beauty Salon. All rights reserved.</span>
+        <span>Crafted with Royal Purple, Sandal Beige, Warm Ivory &amp; Champagne Gold.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       APPOINTMENT BOOKING MODAL
+       ======================================================================== -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="bookingCloseBtn" aria-label="Close booking dialog">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+
+      <div id="bookingFormView">
+        <span class="eyebrow">Private Reservation</span>
+        <h2 class="modal-title" id="bookingModalTitle">Book Your Appointment</h2>
+        <p class="modal-sub">Share your preferred ritual and date. Demo booking stores your request locally.</p>
+
+        <div class="look-pill" id="bookingLookPill" hidden>
+          <span>Selected Studio Look: <strong id="bookingLookText">Long Hair · Obsidian Espresso</strong></span>
+          <button type="button" id="clearLookBtn" style="font-size:0.72rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--royal-purple);font-weight:600;">Clear</button>
+        </div>
+
+        <form id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="clientName">Full Name</label>
+              <input type="text" id="clientName" name="clientName" placeholder="e.g. Aanya Sharma" required>
+            </div>
+            <div class="form-field">
+              <label for="clientPhone">Phone Number</label>
+              <input type="tel" id="clientPhone" name="clientPhone" placeholder="+91 98XXX XXXXX" required>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="bookingService">Preferred Service</label>
+              <select id="bookingService" name="bookingService" required>
+                <option value="Signature Cut &amp; Studio Color">Signature Cut &amp; Studio Color</option>
+                <option value="Luxury Hair Spa">Luxury Hair Spa</option>
+                <option value="Keratin Treatment">Keratin Treatment</option>
+                <option value="Hair Smoothening">Hair Smoothening</option>
+                <option value="Hair Coloring">Hair Coloring</option>
+                <option value="Hydra Facial">Hydra Facial</option>
+                <option value="Premium Skin Care">Premium Skin Care</option>
+                <option value="Bridal Makeup">Bridal Makeup</option>
+                <option value="Nail Art">Nail Art</option>
+                <option value="Manicure and Pedicure">Manicure &amp; Pedicure</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="bookingDate">Preferred Date</label>
+              <input type="date" id="bookingDate" name="bookingDate" required>
+            </div>
+            <div class="form-field">
+              <label for="bookingTime">Preferred Time</label>
+              <select id="bookingTime" name="bookingTime" required>
+                <option value="10:30 AM">10:30 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="02:00 PM">02:00 PM</option>
+                <option value="04:00 PM">04:00 PM</option>
+                <option value="06:00 PM">06:00 PM</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="bookingNotes">Stylist Notes (Optional)</label>
+              <textarea id="bookingNotes" name="bookingNotes" rows="2" placeholder="Hair length, upcoming occasion, or color inspiration..."></textarea>
+            </div>
+          </div>
+
+          <p id="bookingError" style="color:#8F2D46;font-size:0.82rem;margin-top:0.85rem;min-height:1.1em;" role="alert"></p>
+
+          <button type="submit" class="btn btn--primary" id="submitBookingBtn" style="width:100%;margin-top:0.6rem;">
+            Confirm Reservation Request
+          </button>
+        </form>
+      </div>
+
+      <div class="booking-confirm" id="bookingConfirmView" hidden>
+        <div class="booking-confirm__icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h2 class="modal-title" style="margin-bottom:0.25rem;">Reservation Received</h2>
+        <p class="modal-sub" id="confirmSummary" style="margin-bottom:0.4rem;"></p>
+        <span class="booking-confirm__ref" id="confirmRefCode">TGBS-2026-0148</span>
+        <p style="font-size:0.84rem;color:var(--ink-muted);max-width:44ch;margin:0 auto 1.6rem;">
+          Our concierge team prepares your private suite with complimentary botanical tea.
+          This is an interactive preview saved locally in your browser.
+        </p>
+        <button type="button" class="btn btn--secondary" id="doneBookingBtn">Return to Salon</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
